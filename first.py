@@ -3,5 +3,5 @@ def funv():
   print(222)
 funv()
 def mine():
-  return
+  return 1
 mine()
