@@ -1,6 +1,1 @@
-import pandas
-import math
-
-
-
-print("vvce mysore112")
+print("xxxxxx")
